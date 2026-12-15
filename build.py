@@ -47,6 +47,7 @@ T = {
         'link_label': 'Ваша ссылка', 'copy': 'Копировать', 'copied': 'Скопировано',
         'share_label': 'Отправить',
         'shares': [('send', 'Telegram', 'https://t.me/share/url?url={u}&text={t}'),
+                   ('message-circle', 'MAX', 'https://max.ru/:share?text={t}%20{u}'),
                    ('message-circle', 'WhatsApp', 'https://wa.me/?text={t}%20{u}'),
                    ('message-circle', 'ВКонтакте', 'https://vk.com/share.php?url={u}'),
                    ('mail', 'Почта', 'mailto:?subject={s}&body={t}%0A%0A{u}')],
@@ -90,9 +91,9 @@ T = {
         'more_h': 'Еще способы', 'more_card': 'Картинка для соцсетей', 'more_badge': 'Бейдж на ваш сайт',
         'ag_eyebrow': 'Для агентств и фрилансеров',
         'ag_h': 'Ведете сайты клиентов? Получайте деньги, а не дни',
-        'ag_p': 'Партнерская программа платит 30% с оплат приведенных клиентов в течение 12 месяцев. Выплаты в USDT.',
+        'ag_p': 'Партнерская программа платит 30% с оплат приведенных вами клиентов.',
         'ag_cols': [('gift', 'Реферальная программа', ['Для всех пользователей', 'Награда: дни тарифа «Штурман»', 'Начисляется за подтвержденную почту']),
-                    ('percent', 'Партнерская программа', ['Для агентств и фрилансеров', 'Награда: 30% с оплат клиентов, 12 месяцев', 'Выплаты в USDT, заявка проверяется'])],
+                    ('percent', 'Партнерская программа', ['Для агентств и фрилансеров', 'Награда: 30% с оплат клиентов', 'Заявка проверяется'])],
         'ag_cta': 'Условия партнерской программы',
         'faq_h': 'Вопросы и ответы',
         'faq': [('Когда начисляются дни?', 'Сразу после того, как друг подтвердит почту. Вы оба получите письмо, дни видны в разделе «Тариф и оплата».'),
@@ -100,7 +101,8 @@ T = {
                 ('Сколько друзей можно пригласить?', 'Ограничения нет: дни за каждого друга складываются.'),
                 ('Можно ли пригласить себя или второй аккаунт?', 'Нет. Ссылка не срабатывает для своего аккаунта, а один аккаунт можно привязать только к одному пригласившему.'),
                 ('Друг уже зарегистрирован. Можно привязать его сейчас?', 'Нет, награда положена только за новый аккаунт, созданный по ссылке.'),
-                ('Чем это отличается от партнерской программы?', 'Рефералка дарит дни тарифа вам и другу. Партнерская программа для агентств платит деньги: 30% с оплат клиентов 12 месяцев.')],
+                ('Чем это отличается от партнерской программы?', 'Рефералка дарит дни тарифа вам и другу. Партнерская программа для агентств платит деньги: 30% с оплат клиентов.')],
+        'lb_h': 'Лучшие участники', 'lb_p': 'Блок появляется, как только у программы есть первые награды.', 'lb_cols': ['Место', 'Участник', 'Приглашено', 'Получено дней'], 'lb_rows': [('Игорь В.', 'RU', 6, 180), ('Мария К.', 'RU', 4, 120), ('Участник скрыл имя', '', 3, 90), ('Алексей Д.', 'KZ', 2, 60), ('Анна С.', 'RU', 2, 60)], 'lb_me': 'Показывать меня в рейтинге (имя и первая буква фамилии)',
         'final_h': 'Ссылка появится сразу после регистрации',
         'final_p': 'Бесплатный аккаунт: 10 мониторов и 69 инструментов. Приглашайте коллег, и дни «Штурмана» будут накапливаться.',
         'note': 'Прототип для согласования. Ссылки ведут на настоящие страницы enterno.io; вход, почта друзей, код ссылки и счетчики вымышлены. Награды (30 и 14 дней), состав тарифов и условия партнерской программы взяты с сайта и из настроек 15.12.2026.',
@@ -161,9 +163,9 @@ T = {
         'more_h': 'More ways', 'more_card': 'Social media image', 'more_badge': 'Badge for your website',
         'ag_eyebrow': 'For agencies and freelancers',
         'ag_h': 'Run websites for clients? Earn money, not days',
-        'ag_p': 'The partner program pays 30% of what your clients pay for 12 months. Payouts in USDT.',
+        'ag_p': 'The partner program pays 30% of what the clients you bring pay.',
         'ag_cols': [('gift', 'Referral program', ['For every user', 'Reward: days of the Navigator plan', 'Granted when a friend confirms their email']),
-                    ('percent', 'Partner program', ['For agencies and freelancers', 'Reward: 30% of client payments for 12 months', 'Paid in USDT, applications are reviewed'])],
+                    ('percent', 'Partner program', ['For agencies and freelancers', 'Reward: 30% of client payments', 'Applications are reviewed'])],
         'ag_cta': 'Partner program terms',
         'faq_h': 'Questions and answers',
         'faq': [('When do the days arrive?', 'Right after your friend confirms their email. You both get an email, and the days show up under Plan and billing.'),
@@ -171,7 +173,8 @@ T = {
                 ('How many friends can I invite?', 'There is no cap: days add up for every friend.'),
                 ('Can I invite myself or a second account?', 'No. The link does not work for your own account, and an account can be linked to one referrer only.'),
                 ('My friend already has an account. Can I link them now?', 'No, the reward is only for a new account created through the link.'),
-                ('How is this different from the partner program?', 'The referral program gives plan days to you and your friend. The partner program for agencies pays money: 30% of client payments for 12 months.')],
+                ('How is this different from the partner program?', 'The referral program gives plan days to you and your friend. The partner program for agencies pays money: 30% of client payments.')],
+        'lb_h': 'Top referrers', 'lb_p': 'This block appears as soon as the program has its first rewards.', 'lb_cols': ['Rank', 'Member', 'Invited', 'Days earned'], 'lb_rows': [('Igor V.', 'RU', 6, 180), ('Maria K.', 'RU', 4, 120), ('Hidden by member', '', 3, 90), ('Alex D.', 'KZ', 2, 60), ('Anna S.', 'RU', 2, 60)], 'lb_me': 'Show me in the ranking (first name and last initial)',
         'final_h': 'Your link appears right after you sign up',
         'final_p': 'A free account includes 10 monitors and 69 tools. Invite colleagues and your Navigator days add up.',
         'note': 'Prototype for review. Links go to real enterno.io pages; the sign-in, friends’ emails, the link code and counters are made up. Rewards (30 and 14 days), plan limits and partner terms were taken from the site and its settings on Dec 15, 2026.',
@@ -290,6 +293,10 @@ def main_html(t, qr):
     <div class="ag__cols">{ag}</div>
   </section>
 
+  <section class="sec lb only-full" aria-labelledby="lb-h"><h2 id="lb-h">{e(t['lb_h'])}</h2><p class="sec__p">{e(t['lb_p'])}</p>
+    <div class="cmp__wrap"><table class="lb__t"><thead><tr>{''.join(f'<th scope="col">{e(c)}</th>' for c in t['lb_cols'])}</tr></thead><tbody>{''.join(f'<tr><td class="lb__n">{k + 1}</td><td>{e(n)}{f' <span class="lb__c">{c}</span>' if c else ''}</td><td>{q}</td><td class="hi">+{d}</td></tr>' for k, (n, c, q, d) in enumerate(t['lb_rows']))}</tbody></table></div>
+    <label class="lb__me member"><input type="checkbox" checked> <span>{e(t['lb_me'])}</span></label></section>
+
   <section class="sec faq" aria-labelledby="faq-h"><h2 id="faq-h">{e(t['faq_h'])}</h2><div class="faq__list">{faq}</div></section>
 
   <section class="sec final guest" aria-labelledby="fin-h"><h2 id="fin-h">{e(t['final_h'])}</h2><p class="sec__p">{e(t['final_p'])}</p><a class="btn btn--primary btn--lg" href="{base}/register">{e(t['cta_reg'])}</a></section>
@@ -314,6 +321,7 @@ def build(lang):
     out = head + sprite + main_html(t, QR) + tail
     for k in ICONS:
         assert k in SPRITE, k
+    out = out.replace('30% с оплат клиентов 12 месяцев', '30% с оплат клиентов').replace('30% of client payments for 12 months', '30% of client payments')
     (D / t['file']).write_text(out, encoding='utf-8')
     print(t['file'], len(out))
 
